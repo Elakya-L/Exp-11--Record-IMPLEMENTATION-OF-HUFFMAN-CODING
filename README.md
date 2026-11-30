@@ -31,9 +31,9 @@ Step 7 Store and print the Huffman code for each character.
 
 ## Program
 
-```python
+```
 # Step 1: Get the input string
-input_string = "Elakya Lakshmi Narayanan"
+input_string = "Elakya L"
 
 # Step 2: Calculate frequency of each character
 frequency = {}
@@ -92,7 +92,8 @@ The program calculates the frequency of each character in the input string and c
 
 The Huffman code assigned to each character is displayed in the following format:
 
-<img width="194" height="288" alt="image" src="https://github.com/user-attachments/assets/4adf8ce6-b131-4a2e-bead-6692ba753337" />
+<img width="192" height="162" alt="image" src="https://github.com/user-attachments/assets/74136726-6bb5-4405-beb9-8867100d87cc" />
+
 
 
 Each character receives a binary Huffman code based on its position in the constructed Huffman tree.
